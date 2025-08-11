@@ -1,0 +1,4 @@
+FROM laravelsail/php82-composer:latest
+WORKDIR /var/www/html
+COPY . .
+RUN composer install --ignore-platform-reqs
